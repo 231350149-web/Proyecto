@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recolección y Almacenamiento de Agua de Lluvia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💧 Recolección y Almacenamiento de Agua de Lluvia</h1>
+    <p>Colonia El Campesino | Proyecto de Cristina Prado Ramírez</p>
+    <p>Asesora: Olga Alarcón Carlín | Grupo: M23C2G52-027 Generación 52</p>
+  </header>
+
+  <nav class="menu">
+    <a href="#" onclick="mostrarSeccion('introduccion')">Introducción</a>
+    <a href="#" onclick="mostrarSeccion('descripcion')">Descripción</a>
+    <a href="#" onclick="mostrarSeccion('objetivo')">Objetivo</a>
+    <a href="#" onclick="mostrarSeccion('metas')">Metas</a>
+    <a href="#" onclick="mostrarSeccion('beneficios')">Beneficios</a>
+    <a href="#" onclick="mostrarSeccion('reflexion')">Reflexión</a>
+    <a href="#" onclick="mostrarSeccion('galeria')">Galería</a>
+  </nav>
+
+  <main class="contenido">
+    <section id="introduccion">
+      <h2>🌿 Introducción</h2>
+      <p>México presenta graves problemas por la contaminación y escasez de agua, de hecho, se tienen 12 millones de habitantes sin acceso a agua potable, dejando a los habitantes de distintas colonias incapaces de realizar actividades diarias. Esto se debe a que los mantos acuíferos están sobreexplotados, según la IMCO: “En 2018, 18% de los acuíferos subterráneos estaban sobreexplotados”. Otra de las problemáticas son las fugas, ya que el 46% de agua suministrada se pierde debido a fugas en las redes de abastecimiento (IMCO, 2022).</p>
+    </section>
+
+    <section id="descripcion">
+      <h2>🔍 Descripción del Proyecto</h2>
+      <p>Este proyecto busca implementar sistemas de recolección y almacenamiento de agua de lluvia mediante la capacitación de los vecinos sobre la instalación, uso y mantenimiento de estos, garantizando el suministro y calidad del agua en la colonia El Campesino, que enfrenta cortes frecuentes y problemas de contaminación.</p>
+    </section>
+
+    <section id="objetivo">
+      <h2>🎯 Objetivo</h2>
+      <p>Garantizar el acceso a agua limpia, suficiente y de calidad en la colonia El Campesino mediante la recolección y almacenamiento de agua de lluvia, capacitando a la población en su instalación, uso y mantenimiento, promoviendo la conciencia sobre la importancia del agua para reducir los efectos de los cortes prolongados del suministro.</p>
+    </section>
+
+    <section id="metas">
+      <h2>🏆 Metas</h2>
+      <ul>
+        <li>Analizar la capacidad de las viviendas de la colonia El Campesino para instalar sistemas de captación de agua de lluvia.</li>
+        <li>Capacitar a la población sobre el mantenimiento de los equipos de captación.</li>
+        <li>Implementar los sistemas de captación de agua de lluvia en las viviendas de la colonia.</li>
+        <li>Evaluar los resultados y mejoras obtenidas tras la implementación de los sistemas.</li>
+        <li>Crear conciencia en instituciones e institutos gubernamentales sobre la importancia del agua.</li>
+      </ul>
+    </section>
+
+    <section id="beneficios">
+      <h2>💡 Beneficios</h2>
+      <ul>
+        <li>Reducción de enfermedades.</li>
+        <li>Comunidad autosustentable.</li>
+        <li>Menor impacto económico en servicios básicos.</li>
+        <li>Obtención y almacenamiento de agua.</li>
+        <li>Reducción de escasez y cortes frecuentes.</li>
+      </ul>
+    </section>
+
+    <section id="reflexion">
+      <h2>💭 Reflexión Personal</h2>
+      <p>Participar en el proyecto de recolección y almacenamiento de agua de lluvia en la colonia El Campesino me permitió comprender de manera más profunda los problemas que enfrenta nuestra comunidad respecto al agua, como la escasez, los cortes frecuentes y la contaminación. Aprendí que pequeñas acciones, como instalar sistemas de captación y capacitar a los vecinos, pueden generar un gran impacto en la calidad de vida de las personas y en la sustentabilidad de la colonia.</p>
+      <p>Además, este proyecto me hizo valorar la importancia del trabajo colaborativo y la educación ambiental, ya que involucrar a la comunidad en la instalación y mantenimiento de los sistemas garantiza que los beneficios sean duraderos. Personalmente, me siento satisfecha de haber contribuido a crear conciencia sobre el uso responsable del agua y de haber ofrecido soluciones prácticas para disminuir los efectos de los cortes y mejorar la salud y el bienestar de los habitantes.</p>
+      <p>En conclusión, este proyecto no solo permitió generar un cambio tangible en la disponibilidad de agua, sino que también fortaleció mi compromiso con la protección del medio ambiente y me enseñó que la sustentabilidad comienza con pequeñas acciones en nuestra propia comunidad.</p>
+    </section>
+
+    <section id="galeria">
+      <h2>📸 Galería</h2>
+      <div class="galeria">
+        <img src="diagcris.jpg" alt="Diagrama del proyecto de recolección de agua">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Elaborado por Cristina Prado Ramírez | Prepa en Línea-SEP</p>
+  </footer>
+
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll('main.contenido > section');
+      secciones.forEach(sec => {
+        sec.style.display = (sec.id === id) ? 'block' : 'none';
+      });
+    }
+
+    window.onload = function() {
+      mostrarSeccion('introduccion'); // Mostrar introducción al cargar
+    }
+  </script>
+</body>
+</html>
